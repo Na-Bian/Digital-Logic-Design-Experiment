@@ -7,6 +7,7 @@
 * Logisim 2
 * Microsoft Excel
 * Microsoft Word
+* Microsoft Visio
 * Foxit PDF Editor
 * OpenAI Codex
 
