@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+~$*.docx
+*.tmp
+*.bak
+
+# Large local tool binaries kept out of the repository by default.
+logisim-evolution-*-all.jar
